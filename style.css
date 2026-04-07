@@ -1,0 +1,25 @@
+@font-face {
+	font-family: "Copernicus";
+	src: local("Copernicus"),
+		url("https://rawcdn.githack.com/marcoms/fonts/main/serif/copernicus/CopernicusBook.otf");
+}
+
+@font-face {
+	font-family: "Copernicus";
+	font-weight: bold;
+	src: local("Copernicus"),
+		url("https://rawcdn.githack.com/marcoms/fonts/main/serif/copernicus/Copernicus-Bold.otf");
+}
+
+@font-face {
+	font-family: "Martina Plantijn";
+	src: local("Martina Plantijn"),
+		url("https://rawcdn.githack.com/marcoms/fonts/refs/heads/main/serif/plantijn/MartinaPlantijnLight.ttf");
+}
+
+@font-face {
+	font-family: "Martina Plantijn";
+	font-style: italic;
+	src: local("Martina Plantijn"),
+		url("https://github.com/marcoms/fonts/blob/main/serif/plantijn/MartinaPlantijnLightItalic.ttf");
+}
